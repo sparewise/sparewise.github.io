@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How Sparewise decides what is safe to clear | Sparewise</title>
+<title>How Sparewise decides what can be cleared | Sparewise</title>
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/img/icon-512.png">
 <link rel="apple-touch-icon" href="/img/icon-180.png">
@@ -12,7 +12,7 @@
 <link rel="canonical" href="https://sparewise.app/how-it-decides/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Sparewise">
-<meta property="og:title" content="How Sparewise decides what is safe to clear | Sparewise">
+<meta property="og:title" content="How Sparewise decides what can be cleared | Sparewise">
 <meta property="og:description" content="What Sparewise will clear, what it never touches, and the checks it runs before every change.">
 <meta property="og:url" content="https://sparewise.app/how-it-decides/">
 <meta property="og:image" content="https://sparewise.app/img/og-image.png?v=2">
@@ -21,12 +21,12 @@
 <meta property="og:image:alt" content="Sparewise: see why your drive is full. You approve every change.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@sparewiseapp">
-<meta name="twitter:title" content="How Sparewise decides what is safe to clear | Sparewise">
+<meta name="twitter:title" content="How Sparewise decides what can be cleared | Sparewise">
 <meta name="twitter:description" content="What Sparewise will clear, what it never touches, and the checks it runs before every change.">
 <meta name="twitter:image" content="https://sparewise.app/img/og-image.png?v=2">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"How Sparewise decides what is safe to clear","description":"What Sparewise will clear, what it never touches, and the checks it runs before every change.","url":"https://sparewise.app/how-it-decides/","inLanguage":"en","image":"https://sparewise.app/img/og-image.png?v=2","dateModified":"2026-10-16","author":{"@type":"Person","name":"The Sparewise developer"},"publisher":{"@type":"Organization","name":"Sparewise","logo":{"@type":"ImageObject","url":"https://sparewise.app/img/icon-512.png"}},"about":{"@type":"SoftwareApplication","name":"Sparewise","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Sparewise","item":"https://sparewise.app/"},{"@type":"ListItem","position":2,"name":"How Sparewise decides what is safe to clear","item":"https://sparewise.app/how-it-decides/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"How Sparewise decides what can be cleared","description":"What Sparewise will clear, what it never touches, and the checks it runs before every change.","url":"https://sparewise.app/how-it-decides/","inLanguage":"en","image":"https://sparewise.app/img/og-image.png?v=2","dateModified":"2026-10-16","author":{"@type":"Person","name":"The Sparewise developer"},"publisher":{"@type":"Organization","name":"Sparewise","logo":{"@type":"ImageObject","url":"https://sparewise.app/img/icon-512.png"}},"about":{"@type":"SoftwareApplication","name":"Sparewise","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Sparewise","item":"https://sparewise.app/"},{"@type":"ListItem","position":2,"name":"How Sparewise decides what can be cleared","item":"https://sparewise.app/how-it-decides/"}]}</script>
 <!-- seo:end -->
 <link rel="stylesheet" href="/style.css">
 </head>
@@ -36,14 +36,14 @@
   <nav><a href="/">Home</a><a href="/guides/">Guides</a><a href="https://github.com/sparewise/sparewise">GitHub</a></nav>
 </header>
 <main><article>
-<h1>How Sparewise decides what is safe to clear</h1>
+<h1>How Sparewise decides what can be cleared</h1>
 <p><strong>Short answer:</strong> not by file type or by guessing. Sparewise only offers what comes back by itself, and tells you why for each one. Everything else is shown to you, never removed.</p>
 <h2>What it offers to clear</h2>
 <ul class="ticks">
 <li>Caches at known locations: npm, pnpm, Yarn, pip, uv, NuGet, Gradle, Maven, Cargo, Go, browser and editor caches, Windows temporary files and more.</li>
-<li>Each one says in plain words why it is safe: the program that made it rebuilds or downloads it again when needed.</li>
+<li>Each one says in plain words why it can be cleared: the program that made it rebuilds or downloads it again when needed.</li>
 <li>Build folders inside your projects (node_modules, virtual environments, target, bin and obj) are offered only when they really are build output, never when they hold files you committed to git.</li>
-<li>No AI decides this. An assistant you connect can suggest and plan, but it can never make something count as safe.</li>
+<li>No AI decides this. An assistant you connect can suggest and plan, but it can never make something count as clearable.</li>
 </ul>
 <h2>What it never removes</h2>
 <p><a href="/folders/">See every folder it knows, with its verdict →</a></p>
@@ -80,7 +80,7 @@
 </article></main>
 <footer>
   <a href="/">Home</a><a href="https://github.com/sparewise/sparewise/issues/new">Report a problem</a><a href="https://github.com/sparewise/sparewise/discussions">Questions</a>
-  <p>© 2026 the Sparewise developer. Free to use; proprietary.</p>
+  <p>© 2026 the Sparewise developer. Free and <a href="https://github.com/sparewise/sparewise">open source</a> (GPL-3.0).</p>
 </footer>
 </body>
 </html>

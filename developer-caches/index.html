@@ -7,13 +7,13 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/img/icon-512.png">
 <link rel="apple-touch-icon" href="/img/icon-180.png">
-<meta name="description" content="Package manager caches rebuild by themselves, so clearing them is safe. Find them all in one scan and free a set amount with undo.">
+<meta name="description" content="Package manager caches rebuild by themselves, so clearing them loses nothing you made. Find them all in one scan and free a set amount with undo.">
 <!-- seo:start -->
 <link rel="canonical" href="https://sparewise.app/developer-caches/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Sparewise">
 <meta property="og:title" content="Developer caches are eating my SSD (npm, pip, Gradle, NuGet) | Sparewise">
-<meta property="og:description" content="Package manager caches rebuild by themselves, so clearing them is safe. Find them all in one scan and free a set amount with undo.">
+<meta property="og:description" content="Package manager caches rebuild by themselves, so clearing them loses nothing you made. Find them all in one scan and free a set amount with undo.">
 <meta property="og:url" content="https://sparewise.app/developer-caches/">
 <meta property="og:image" content="https://sparewise.app/img/og-image.png?v=2">
 <meta property="og:image:width" content="1200">
@@ -22,10 +22,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@sparewiseapp">
 <meta name="twitter:title" content="Developer caches are eating my SSD (npm, pip, Gradle, NuGet) | Sparewise">
-<meta name="twitter:description" content="Package manager caches rebuild by themselves, so clearing them is safe. Find them all in one scan and free a set amount with undo.">
+<meta name="twitter:description" content="Package manager caches rebuild by themselves, so clearing them loses nothing you made. Find them all in one scan and free a set amount with undo.">
 <meta name="twitter:image" content="https://sparewise.app/img/og-image.png?v=2">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Developer caches are eating my SSD","description":"Package manager caches rebuild by themselves, so clearing them is safe. Find them all in one scan and free a set amount with undo.","url":"https://sparewise.app/developer-caches/","inLanguage":"en","image":"https://sparewise.app/img/og-image.png?v=2","dateModified":"2026-10-16","author":{"@type":"Person","name":"The Sparewise developer"},"publisher":{"@type":"Organization","name":"Sparewise","logo":{"@type":"ImageObject","url":"https://sparewise.app/img/icon-512.png"}},"about":{"@type":"SoftwareApplication","name":"Sparewise","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Developer caches are eating my SSD","description":"Package manager caches rebuild by themselves, so clearing them loses nothing you made. Find them all in one scan and free a set amount with undo.","url":"https://sparewise.app/developer-caches/","inLanguage":"en","image":"https://sparewise.app/img/og-image.png?v=2","dateModified":"2026-10-16","author":{"@type":"Person","name":"The Sparewise developer"},"publisher":{"@type":"Organization","name":"Sparewise","logo":{"@type":"ImageObject","url":"https://sparewise.app/img/icon-512.png"}},"about":{"@type":"SoftwareApplication","name":"Sparewise","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Sparewise","item":"https://sparewise.app/"},{"@type":"ListItem","position":2,"name":"Developer caches are eating my SSD","item":"https://sparewise.app/developer-caches/"}]}</script>
 <!-- seo:end -->
 <link rel="stylesheet" href="/style.css">
@@ -37,12 +37,12 @@
 </header>
 <main><article>
 <h1>Developer caches are eating my SSD</h1>
-<p><strong>Short answer:</strong> Package managers keep a copy of everything they ever downloaded. These caches rebuild by themselves, so clearing them is safe. The next install is just a little slower.</p>
+<p><strong>Short answer:</strong> Package managers keep a copy of everything they ever downloaded. These caches rebuild by themselves, so clearing them loses nothing you made. The next install is just a little slower.</p>
 <h2>By hand</h2>
-<p><code>npm cache clean --force</code>, <code>pip cache purge</code>, <code>dotnet nuget locals all --clear</code>, delete <code>~/.gradle/caches</code>… one tool at a time, and you need to know which folders are safe.</p>
+<p><code>npm cache clean --force</code>, <code>pip cache purge</code>, <code>dotnet nuget locals all --clear</code>, delete <code>~/.gradle/caches</code>… one tool at a time, and you need to know which folders rebuild.</p>
 <h2>With Sparewise</h2>
 <ul class="ticks">
-<li>Finds them all in one scan, each with a tested safety rule and the evidence behind it.</li>
+<li>Finds them all in one scan, each with a tested rule and the evidence behind it.</li>
 <li>"Free 20 GB" picks the smallest set of caches that reaches your goal, and sets everything aside first, to put back in one click.</li>
 <li>Shows how fast each cache grows back, so you know what is worth clearing.</li>
 <li>Lists NuGet versions no project uses, and old Node and Java versions with the command that removes each.</li>
@@ -53,7 +53,7 @@
 </article></main>
 <footer>
   <a href="/">Home</a><a href="https://github.com/sparewise/sparewise/issues/new">Report a problem</a><a href="https://github.com/sparewise/sparewise/discussions">Questions</a>
-  <p>© 2026 the Sparewise developer. Free to use; proprietary.</p>
+  <p>© 2026 the Sparewise developer. Free and <a href="https://github.com/sparewise/sparewise">open source</a> (GPL-3.0).</p>
 </footer>
 </body>
 </html>

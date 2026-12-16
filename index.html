@@ -208,7 +208,7 @@ footer nav a:hover{color:var(--text)}
 <header class="top"><div class="wrap">
   <a class="brand" href="/"><span class="logo" aria-hidden="true"></span>Sparewise</a>
   <nav>
-    <a href="#features">Features</a><a href="#safety">Safety</a><a href="#agents">AI agents</a><a href="#teams">Teams</a><a href="#faq">FAQ</a><a href="/guides/">Guides</a>
+    <a href="#features">Features</a><a href="#safety">How changes work</a><a href="#agents">AI agents</a><a href="#teams">Teams</a><a href="#faq">FAQ</a><a href="/guides/">Guides</a>
     <a class="btn primary small" href="https://apps.microsoft.com/detail/9NHXHFH3CF1B">Get it free</a>
   </nav>
 </div></header>
@@ -221,8 +221,10 @@ footer nav a:hover{color:var(--text)}
     <p class="lead">A free, honest PC cleaner for everyone: temp files, browser caches, Windows leftovers, big and duplicate files, programs you no longer use, and the caches developer and AI tools leave behind. It explains every item, changes nothing until you say so, and most changes can be put back. It also tells you if your PC has been crashing or your battery is worn.</p>
     <div class="cta">
       <a class="btn primary" href="https://apps.microsoft.com/detail/9NHXHFH3CF1B"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10 4.5v7H3zM11 4.4 21 3v8.5H11zM3 12.5h7v7L3 18.5zM11 12.5h10V21l-10-1.4z"/></svg>Get it from the Microsoft Store</a>
-      <a class="btn light" href="https://github.com/sparewise/sparewise/releases/latest/download/Sparewise-win-Setup.exe">Download the installer</a>
+      <a class="btn light" href="https://github.com/sparewise/sparewise/releases/latest/download/Sparewise-win-Setup.exe">Installer for developers</a>
+      <a class="btn light" href="https://github.com/sparewise/sparewise/releases/latest/download/Sparewise-win-x64.zip">Portable zip, no install</a>
     </div>
+    <div class="trust"><span>Or in a terminal: <code>winget install 9NHXHFH3CF1B --source msstore</code></span><span>The installer is for developers; Windows SmartScreen may warn because it is not code-signed. The Store copy is signed by Microsoft. Can't install programs? Unzip the portable zip anywhere and run Sparewise.App.exe; no admin rights needed (<a href="https://github.com/sparewise/sparewise/releases/latest/download/Sparewise-win-arm64.zip">ARM version</a>).</span></div>
     <div class="trust">
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Free</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Windows 10 &amp; 11, x64 and ARM</span>
@@ -231,7 +233,7 @@ footer nav a:hover{color:var(--text)}
     </div>
     <div class="stage">
       <div class="window"><div class="bar"><i></i><i></i><i></i></div><img src="/img/home.png" width="1280" height="860" alt="Sparewise Home: the drive in parts and how much it offers to free"></div>
-      <div class="chip c1"><span class="i" style="background:var(--green-l);color:var(--green)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5 9-10"/></svg></span><div><b>25.7 GB safe to clear</b><span>Rebuilds by itself</span></div></div>
+      <div class="chip c1"><span class="i" style="background:var(--green-l);color:var(--green)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12l5 5 9-10"/></svg></span><div><b>25.7 GB can be cleared</b><span>Rebuilds by itself</span></div></div>
       <div class="chip c2"><span class="i" style="background:var(--blue-l);color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></span><div><b>Put things back</b><span>Recycle Bin or Set aside</span></div></div>
       <div class="chip c3"><span class="i" style="background:var(--violet-l);color:var(--violet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9"/></svg></span><div><b>13 GB in idle projects</b><span>Clear or hibernate</span></div></div>
     </div>
@@ -248,7 +250,7 @@ footer nav a:hover{color:var(--text)}
 
 <section class="stats"><div class="wrap"><div class="row">
   <div class="stat"><b>155</b><span>developer, AI and Windows folders it understands</span></div>
-  <div class="stat"><b>87</b><span>that come back by themselves, so they are safe to clear</span></div>
+  <div class="stat"><b>87</b><span>that come back by themselves, so they can be cleared</span></div>
   <div class="stat"><b>30</b><span>languages, right-to-left included</span></div>
   <div class="stat"><b>0</b><span>bytes about your PC sent anywhere</span></div>
 </div></div></section>
@@ -272,7 +274,7 @@ footer nav a:hover{color:var(--text)}
       <p class="sub" style="margin-bottom:0">Smart Scan checks caches, AI models, apps, Windows files, disks, startup programs and your projects, then gives one short list of what is worth doing.</p>
       <ul class="list">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>The drive in plain parts: rebuilds itself, can be downloaded again, only here</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>"Free 20 GB" picks the cheapest safe set and asks once</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>"Free 20 GB" picks the fewest caches that rebuild and asks once</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Measures what was really freed, honestly</li>
       </ul>
     </div>
@@ -292,7 +294,7 @@ footer nav a:hover{color:var(--text)}
   </div>
   <div class="steps">
     <div class="step"><b>Looking changes nothing</b><span>A scan never moves, changes or deletes anything.</span></div>
-    <div class="step"><b>You see the plan first</b><span>What will be cleared, how big it is, and why it is safe.</span></div>
+    <div class="step"><b>You see the plan first</b><span>What will be cleared, how big it is, and why it can go.</span></div>
     <div class="step"><b>Nothing changes behind your back</b><span>If anything changed since you looked, that item is left alone.</span></div>
     <div class="step"><b>Most changes can be put back</b><span>Items go to the Recycle Bin or are set aside, and you see what was really freed.</span></div>
   </div>
@@ -325,7 +327,7 @@ claude mcp add sparewise -- npx -y sparewise mcp
     <tr><th>What matters</th><th class="us">Sparewise</th><th>Typical cleaner</th></tr>
     <tr><td>Developer and AI caches, model folders, WSL and Docker</td><td class="y">Each one named and sized</td><td class="n">Rarely</td></tr>
     <tr><td>Can put back what it removes</td><td class="y">Recycle Bin or Set aside</td><td class="n">Often permanent</td></tr>
-    <tr><td>Why each item is safe</td><td class="y">Explained in plain words</td><td class="n">"Junk"</td></tr>
+    <tr><td>Why each item can go</td><td class="y">Explained in plain words</td><td class="n">"Junk"</td></tr>
     <tr><td>Old projects and duplicate packages</td><td class="y">Clear, hibernate, measure</td><td class="n">No</td></tr>
     <tr><td>AI agents under your policy</td><td class="y">MCP, audited, reversible</td><td class="n">No</td></tr>
     <tr><td>Telemetry and accounts</td><td class="y">None</td><td class="n">Common</td></tr>
@@ -338,7 +340,7 @@ claude mcp add sparewise -- npx -y sparewise mcp
   <p class="sub">Roll it out with the tools you already use. Each PC writes its own status to a shared folder you control; nothing goes to us. <a href="/teams/">Set it up in four steps &rarr;</a></p></div>
   <div class="teams">
     <div class="card"><div class="ico" style="background:var(--blue-l);color:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>Fleet report</h3><p>Every machine in one list, most in need first: free space, days until full, what could be freed. Silent machines are flagged.</p></div>
-    <div class="card"><div class="ico" style="background:var(--green-l);color:var(--green)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 14l2 2 4-4"/></svg></div><h3>Policy file</h3><p>Caps, allowed changes and protected folders in one JSON file. A wrong value falls back to the safe default: nothing runs unattended.</p></div>
+    <div class="card"><div class="ico" style="background:var(--green-l);color:var(--green)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 14l2 2 4-4"/></svg></div><h3>Policy file</h3><p>Caps, allowed changes and protected folders in one JSON file. A wrong value falls back to the locked default: nothing runs unattended.</p></div>
     <div class="card"><div class="ico" style="background:var(--amber-l);color:var(--amber)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg></div><h3>Deploy your way</h3><p>Per-user install without admin rights, a CLI with JSON output, and scheduled reports through Task Scheduler or Intune.</p></div>
   </div>
 </div></section>
@@ -350,7 +352,7 @@ claude mcp add sparewise -- npx -y sparewise mcp
     <details open><summary>Is it free?</summary><p>Yes, everything is free today, with no account and no ads. Later versions may add paid features; anything you already have keeps working.</p></details>
     <details><summary>Does it send anything anywhere?</summary><p>No. No telemetry, no analytics, no account. It checks GitHub for updates and reaches only what you ask it to. See the privacy page.</p></details>
     <details><summary>Why does Windows warn when I run the installer?</summary><p>It is new and not code-signed yet. The Microsoft Store copy installs with no warning. With the installer, choose More info, then Run anyway.</p></details>
-    <details><summary>How fast is it?</summary><p>Measured on one laptop (Intel Core i7-1360P, NVMe SSD, 552 GB in use, Sparewise 0.3.53): the Smart Scan takes about 16 seconds. A map of the whole C: drive takes about 2&frac34; minutes without administrator rights, or seconds with Map faster, which reads the drive's own file table after one administrator prompt. Your PC will differ: more files take longer.</p></details>
+    <details><summary>How fast is it?</summary><p>Measured on one laptop (Intel Core i7-1360P, NVMe SSD, 552 GB in use): the Smart Scan takes about 17 seconds. A map of the whole C: drive takes about 2&frac34; minutes without administrator rights, or seconds with Map faster, which reads the drive's own file table after one administrator prompt. Your PC will differ: more files take longer.</p></details>
     <details><summary>How does it update?</summary><p>By itself. Once a day Sparewise checks for a new version and downloads it in the background. When it is ready, a Restart to update button appears in the left menu: one click and Sparewise closes, updates and opens again in a few seconds. If you never click it, the update installs the next time you close the app. You can turn automatic updates off in Settings. The Microsoft Store version is updated by the Store.</p></details>
     <details><summary>Mac or Linux?</summary><p>Windows 10 and 11 only, for now. There is no Mac or Linux version yet.</p></details>
   </div>
@@ -369,7 +371,7 @@ claude mcp add sparewise -- npx -y sparewise mcp
 <footer><div class="wrap">
   <a class="brand" href="/"><span class="logo" aria-hidden="true"></span>Sparewise</a>
   <nav><a href="/guides/">Guides</a><a href="/how-it-decides/">How it decides</a><a href="/folders/">Every folder</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="https://github.com/sparewise/sparewise/discussions">Questions</a><a href="https://www.npmjs.com/package/sparewise">npm</a></nav>
-  <span>© 2026 the Sparewise developer. Free to use; proprietary.</span>
+  <span>© 2026 the Sparewise developer. Free and <a href="https://github.com/sparewise/sparewise">open source</a> (GPL-3.0).</span>
   <p class="official">Get Sparewise only from the <a href="https://apps.microsoft.com/detail/9NHXHFH3CF1B">Microsoft Store</a>, <a href="https://github.com/sparewise/sparewise/releases">GitHub releases</a>, <a href="https://www.npmjs.com/package/sparewise">npm</a> or this site. Copies from anywhere else are not ours.</p>
 </div></footer>
 </body>
