@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code signing policy | Sparewise</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/img/icon-512.png">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<meta name="description" content="Who builds, reviews and approves Sparewise releases, how the files are signed, and how to check a download.">
+<!-- seo:start -->
+<link rel="canonical" href="https://sparewise.app/code-signing/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Sparewise">
+<meta property="og:title" content="Code signing policy | Sparewise">
+<meta property="og:description" content="Who builds, reviews and approves Sparewise releases, how the files are signed, and how to check a download.">
+<meta property="og:url" content="https://sparewise.app/code-signing/">
+<meta property="og:image" content="https://sparewise.app/img/og-image.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sparewise: see why your drive is full. You approve every change.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@sparewiseapp">
+<meta name="twitter:title" content="Code signing policy | Sparewise">
+<meta name="twitter:description" content="Who builds, reviews and approves Sparewise releases, how the files are signed, and how to check a download.">
+<meta name="twitter:image" content="https://sparewise.app/img/og-image.png?v=2">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","headline":"Code signing policy","description":"Who builds, reviews and approves Sparewise releases, how the files are signed, and how to check a download.","url":"https://sparewise.app/code-signing/","inLanguage":"en","image":"https://sparewise.app/img/og-image.png?v=2","dateModified":"2026-12-16","author":{"@type":"Person","name":"The Sparewise developer"},"publisher":{"@type":"Organization","name":"Sparewise","logo":{"@type":"ImageObject","url":"https://sparewise.app/img/icon-512.png"}},"about":{"@type":"SoftwareApplication","name":"Sparewise","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Sparewise","item":"https://sparewise.app/"},{"@type":"ListItem","position":2,"name":"Code signing policy","item":"https://sparewise.app/code-signing/"}]}</script>
+<!-- seo:end -->
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="/">Sparewise</a>
+  <nav><a href="/">Home</a><a href="/guides/">Guides</a><a href="https://github.com/sparewise/sparewise">GitHub</a></nav>
+</header>
+<main><article>
+<h1>Code signing policy</h1>
+<p><strong>Today:</strong> the Microsoft Store copy of Sparewise is signed by Microsoft. The installer and zip files on GitHub are not signed yet, so Windows may warn the first time you run them.</p>
+<p><strong>Planned:</strong> we are applying to the SignPath Foundation, which signs open-source programs for free. If Sparewise is accepted, signed files will carry the publisher name "SignPath Foundation" and this note will apply: Free code signing provided by <a href="https://about.signpath.io/">SignPath.io</a>, certificate by <a href="https://signpath.org/">SignPath Foundation</a>.</p>
+
+<h2>What gets signed</h2>
+<p>Only Sparewise's own programs, built from the public source at <a href="https://github.com/sparewise/sparewise">github.com/sparewise/sparewise</a> by an automated build on GitHub. Each signing request is approved by hand.</p>
+
+<h2>Who does what</h2>
+<ul>
+<li><strong>Author and committer:</strong> <a href="https://github.com/aiagenticdeveloper">aiagenticdeveloper</a></li>
+<li><strong>Reviewer:</strong> aiagenticdeveloper. Changes sent by anyone else are reviewed before they are merged.</li>
+<li><strong>Approver of signing requests:</strong> aiagenticdeveloper</li>
+</ul>
+
+<h2>Privacy</h2>
+<p>Sparewise collects nothing. What it connects to, when, and how to turn it off is listed in the <a href="/privacy/">privacy policy</a>.</p>
+
+<h2>Check a download</h2>
+<p>Every release on GitHub lists the SHA-256 checksum of each file. In PowerShell, <code>Get-FileHash .\Sparewise-win-Setup.exe</code> shows the checksum of your copy; the two should match. Get Sparewise only from the Microsoft Store, GitHub releases or npm.</p>
+
+<h2>Uninstall</h2>
+<p>Remove Sparewise in Windows Settings &gt; Apps. Its own data folder, <code>%LocalAppData%\DevStorage</code>, stays so you can still put back items you set aside; delete it yourself when you no longer need it.</p>
+
+<h2>Report a problem with a signed file</h2>
+<p>Use <a href="https://github.com/sparewise/sparewise/security/advisories/new">Report a vulnerability</a> on GitHub; only you and the developer see it.</p>
+<p class="meta">Last updated: 16 December 2026</p>
+</article></main>
+<footer>
+  <a href="/">Home</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="https://github.com/sparewise/sparewise/issues/new">Report a problem</a>
+  <p>© 2026 the Sparewise developer. Free and <a href="https://github.com/sparewise/sparewise">open source</a> (GPL-3.0).</p>
+</footer>
+</body>
+</html>
